@@ -38,6 +38,7 @@ As a result, we will focus this repo to elciit any process or tools that can hel
     - [General MLOps Tools](#general-mlops-tools)
   - [Regulations](#regulations)
   - [Contact](#contact)
+- [KubeStellar Console](https://github.com/kubestellar/console) — Multi-cluster Kubernetes console for LLM productization; deploy, monitor and manage AI/ML workloads across clouds with GitOps automation, RBAC, and observability dashboards.
 
 ## The Survey Paper
 
