@@ -134,6 +134,7 @@ Contribute through opening issues. For instance, you can report new package, lib
 * [dbt](https://www.getdbt.com/) - dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.
 * [dvc](https://github.com/iterative/dvc) - data and model versioning tool
 * [ml-ops](https://ml-ops.org/) - Some good acticles on machine learning operations
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Regulations 
 
